@@ -1,1 +1,1 @@
-# ist311_serchaevgg
+# ist311_serchaevggЛабораторная работа №7. Работа с ветками Git.
